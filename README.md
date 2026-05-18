@@ -39,11 +39,10 @@
 
 | Project | What it does |
 |---|---|
-| [RAG Research](https://github.com/akshita270/RAG-research) | Comparing RAG architectures for hallucination reduction |
-| [Generative AI Bank Chatbot](https://github.com/akshita270/Generative-AI-bank-chatbot-using-LLM) | LLM-powered banking assistant |
-| [GAN for MNIST](https://github.com/akshita270/Generative-Adversarial-Network-for-an-MNIST-Handwritten-Digits) | Generative model trained on handwritten digits |
-| [Image Classification with ANN](https://github.com/akshita270/image-classification-using-ANN) | Neural network image classifier |
-| [Agricultural Crop Optimization](https://github.com/akshita270/agricultural-crop-optimization) | ML-driven crop planning |
+| [Startup Copilot](https://github.com/akshita270/startup-copilot) | AI-powered assistant for startup workflows |
+| [ReflexRAG](https://github.com/akshita270/-ReflexRAG) | Reflexive RAG pipeline with self-correction |
+| [GeneSight](https://github.com/akshita270/GeneSight) | AI-driven genomic data analysis |
+| [RAG Comparison Experiment](https://github.com/akshita270/RAG-comparison-experiment) | Benchmarking RAG architectures for hallucination reduction |
 
 ---
 
