@@ -18,7 +18,7 @@
 |---|---|---|
 | **MedEval AI** | Type 2 diabetes RAG system with hybrid retrieval, LLM-as-a-judge scoring, MLflow tracking and a CI quality gate that fails the build when answer quality drops | [Live demo](https://medeval-ai.vercel.app/) · [Code](https://github.com/akshita270/medeval-ai) |
 | **StartupAI** | 6-agent LangGraph pipeline that turns a business domain into market research, an MVP plan and a pitch deck in under 60 seconds. FastAPI on Cloud Run, SSE streaming, Langfuse tracing | [Live demo](https://startup-copilot-eight.vercel.app/) · [Code](https://github.com/akshita270/startup-copilot) |
-| **Sleep-inspired LLM** | Continual learning for a local LLM (Qwen3-4B + MLX LoRA) with a champion/candidate gate | [Code](https://github.com/akshita270/sleep-inspired-llm) |
+| **Sleep-inspired LLM** | Continual learning for a local LLM (Qwen3-4B + MLX LoRA) with a champion/candidate gate | [Live demo](https://site-three-beta-45.vercel.app/) · [Code](https://github.com/akshita270/sleep-inspired-llm) |
 
 More: [askql](https://github.com/akshita270/askql) (text-to-SQL SaaS) · [RAG comparison experiment](https://github.com/akshita270/RAG-comparison-experiment) · [DevAssist MCP server](https://github.com/akshita270/devassist-workspace)
 
