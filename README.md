@@ -1,60 +1,41 @@
 <h1 align="center">Hi, I'm Akshita Jain 👋</h1>
 
 <p align="center">
-  Data Analyst & AI Engineer at <strong>KarExpert</strong> · Delhi, India<br/>
-  Curious builder of AI workflows — from raw data to intelligent systems
+  Sr. Data Analyst at <strong>KareXpert</strong> building AI features · MS, Boston University · Delhi, India<br/>
+  I build and evaluate LLM agents and RAG systems, from raw data to working products
 </p>
 
----
-
-### About Me
-
-- Working at **KarExpert** as a Data Analyst & AI Engineer
-- Passionate about **exploring AI** and designing end-to-end **AI workflows**
-- Currently deep into **RAG systems**, **LLM pipelines**, and **Generative AI**
-- I enjoy connecting the dots between data, models, and real-world applications
-
----
-
-### What I Work With
-
-**AI & ML**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-000000?style=flat&logo=chainlink&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat&logo=scikit-learn&logoColor=white)
-![HuggingFace](https://img.shields.io/badge/HuggingFace-FFD21E?style=flat&logo=huggingface&logoColor=black)
-
-**Data & Analytics**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat&logo=jupyter&logoColor=white)
+<p align="center">
+  <strong>Open to AI Engineer and Agentic AI Engineer roles</strong><br/>
+  <a href="https://www.linkedin.com/in/akshita-jain07/">LinkedIn</a> · <a href="https://my-portfolio-jade-seven-22.vercel.app">Portfolio</a>
+</p>
 
 ---
 
 ### Projects I'm Proud Of
 
-| Project | What it does |
-|---|---|
-| [Startup Copilot](https://github.com/akshita270/startup-copilot) | AI-powered assistant for startup workflows |
-| [ReflexRAG](https://github.com/akshita270/-ReflexRAG) | Reflexive RAG pipeline with self-correction |
-| [GeneSight](https://github.com/akshita270/GeneSight) | AI-driven genomic data analysis |
-| [RAG Comparison Experiment](https://github.com/akshita270/RAG-comparison-experiment) | Benchmarking RAG architectures for hallucination reduction |
+| Project | What it does | Links |
+|---|---|---|
+| **MedEval AI** | Type 2 diabetes RAG system with hybrid retrieval, LLM-as-a-judge scoring, MLflow tracking and a CI quality gate that fails the build when answer quality drops | [Live demo](https://medeval-ai.vercel.app/) · [Code](https://github.com/akshita270/medeval-ai) |
+| **StartupAI** | 6-agent LangGraph pipeline that turns a business domain into market research, an MVP plan and a pitch deck in under 60 seconds. FastAPI on Cloud Run, SSE streaming, Langfuse tracing | [Live demo](https://startup-copilot-eight.vercel.app/) · [Code](https://github.com/akshita270/startup-copilot) |
+| **Sleep-inspired LLM** | Continual learning for a local LLM (Qwen3-4B + MLX LoRA) with a champion/candidate gate | [Code](https://github.com/akshita270/sleep-inspired-llm) |
+
+More: [askql](https://github.com/akshita270/askql) (text-to-SQL SaaS) · [RAG comparison experiment](https://github.com/akshita270/RAG-comparison-experiment) · [DevAssist MCP server](https://github.com/akshita270/devassist-workspace)
 
 ---
+
+### At Work
+
+- Built FastAPI backend services for an in-house AI BI platform that replaced Power BI, saving about ₹80K/month in licensing
+- Launched "Ask the Dashboard", a Gemini feature that answers dashboard questions in plain English
+- Built an internal RAG chatbot over company documents
+
+### What I Work With
+
+Python · FastAPI · LangGraph · LangChain · RAG (ChromaDB, hybrid search, reranking) · LLM evaluation (LLM-as-a-Judge, RAGAS) · MLflow · GitHub Actions · Docker · Google Cloud Run · MCP
 
 ### Currently Exploring
 
 - Agentic AI workflows (multi-step, tool-using agents)
 - Retrieval-Augmented Generation (RAG) architectures
 - LLM evaluation and hallucination benchmarking
-
----
-
-### Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://linkedin.com/in/akshita-jain07)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/akshita270)
